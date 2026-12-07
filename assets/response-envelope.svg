@@ -1,0 +1,28 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 720 316" width="720" height="316" role="img" aria-labelledby="title desc" xml:lang="zh-CN">
+  <title id="title">一份响应，先看状态再读内容</title>
+  <desc id="desc">状态未完成时停止。状态已完成时，主例检查 output 里的工具请求，或提取最终消息中的 output_text。</desc>
+  <defs>
+    <marker id="arr" viewBox="0 0 8 8" markerWidth="6" markerHeight="6" refX="7" refY="4" orient="auto"><path d="M0 0 8 4 0 8z" fill="#17695d"/></marker>
+    <style>text{font-family:"Microsoft YaHei","PingFang SC","Noto Sans CJK SC",sans-serif;fill:#173e43}.mono{font-family:Consolas,"Liberation Mono",monospace}</style>
+  </defs>
+  <rect x="0" y="0" width="720" height="316" rx="16" fill="#fbfaf3" stroke="none"/>
+  <rect x="26" y="27" width="5" height="25" rx="2" fill="#17695d" stroke="none"/>
+  <text x="44" y="49" font-size="26" font-weight="700">一份响应，先看状态再读内容</text>
+  <rect x="30" y="90" width="187" height="160" rx="10" fill="#fffefa" stroke="#a9bdb3"/>
+  <rect x="30" y="90" width="187" height="43" rx="9" fill="#d7e9df" stroke="none"/>
+  <text x="48" y="119" font-size="21" font-weight="700">模型响应</text>
+  <text x="49" y="160" font-size="16" class="mono">status</text>
+  <text x="49" y="195" font-size="16" class="mono">output[ ]</text>
+  <text x="49" y="229" font-size="16" class="mono">usage</text>
+  <path d="M221 139H260V102H306" fill="none" stroke="#17695d" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round" marker-end="url(#arr)"/>
+  <path d="M260 139V207H306" fill="none" stroke="#17695d" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round" marker-end="url(#arr)"/>
+  <rect x="316" y="79" width="154" height="47" rx="9" fill="#f4ddb4" stroke="none"/><text x="393" y="108.5" font-size="18" text-anchor="middle" font-weight="700">未完成</text>
+  <text x="492" y="108" font-size="21" font-weight="700">停止本轮</text>
+  <text x="317" y="159" font-size="18" >不执行部分生成的参数</text>
+  <rect x="316" y="183" width="154" height="47" rx="9" fill="#d7e9df" stroke="none"/><text x="393" y="212.5" font-size="18" text-anchor="middle" font-weight="700">已完成</text>
+  <text x="492" y="211" font-size="21" font-weight="700">检查输出项</text>
+  <text x="318" y="260" font-size="16" class="mono">function_call</text>
+  <text x="482" y="260" font-size="18" >交给工具分派器</text>
+  <text x="318" y="292" font-size="16" class="mono">output_text</text>
+  <text x="482" y="292" font-size="18" >提取最终回答</text>
+</svg>

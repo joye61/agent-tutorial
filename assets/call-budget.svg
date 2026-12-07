@@ -1,0 +1,33 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 720 284" width="720" height="284" role="img" aria-labelledby="title desc" xml:lang="zh-CN">
+  <title id="title">一批调用怎样耗尽工具预算？</title>
+  <desc id="desc">总预算六次，已经用了五次，本轮请求两次会超限，运行时在执行这一批之前返回 tool_limit。</desc>
+  <defs>
+    <marker id="arr" viewBox="0 0 8 8" markerWidth="6" markerHeight="6" refX="7" refY="4" orient="auto"><path d="M0 0 8 4 0 8z" fill="#17695d"/></marker>
+    <style>text{font-family:"Microsoft YaHei","PingFang SC","Noto Sans CJK SC",sans-serif;fill:#173e43}.mono{font-family:Consolas,"Liberation Mono",monospace}</style>
+  </defs>
+  <rect x="0" y="0" width="720" height="284" rx="16" fill="#fbfaf3" stroke="none"/>
+  <rect x="26" y="27" width="5" height="25" rx="2" fill="#17695d" stroke="none"/>
+  <text x="44" y="49" font-size="26" font-weight="700">一批调用怎样耗尽工具预算？</text>
+  <text x="32" y="88" font-size="19" >示例运行已用 5 次，整次任务最多允许 6 次。</text>
+  <rect x="35" y="112" width="69" height="49" rx="7" fill="#d7e9df" stroke="none"/>
+  <text x="69" y="144" font-size="18" text-anchor="middle">已用</text>
+  <rect x="120" y="112" width="69" height="49" rx="7" fill="#d7e9df" stroke="none"/>
+  <text x="154" y="144" font-size="18" text-anchor="middle">已用</text>
+  <rect x="205" y="112" width="69" height="49" rx="7" fill="#d7e9df" stroke="none"/>
+  <text x="239" y="144" font-size="18" text-anchor="middle">已用</text>
+  <rect x="290" y="112" width="69" height="49" rx="7" fill="#d7e9df" stroke="none"/>
+  <text x="324" y="144" font-size="18" text-anchor="middle">已用</text>
+  <rect x="375" y="112" width="69" height="49" rx="7" fill="#d7e9df" stroke="none"/>
+  <text x="409" y="144" font-size="18" text-anchor="middle">已用</text>
+  <rect x="460" y="112" width="69" height="49" rx="7" fill="#fffefa" stroke="#17695d"/>
+  <text x="494" y="144" font-size="18" text-anchor="middle">剩余</text>
+  <text x="565" y="146" font-size="27" font-weight="700">5 / 6</text>
+  <path d="M34 188H685" fill="none" stroke="#a9bdb3" stroke-width="1" stroke-linecap="round" stroke-linejoin="round" />
+  <rect x="34" y="210" width="164" height="44" rx="9" fill="#f4ddb4" stroke="none"/>
+  <text x="116" y="239" font-size="18" text-anchor="middle" font-weight="700">本轮申请 2 次</text>
+  <path d="M206 232H251" fill="none" stroke="#17695d" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round" marker-end="url(#arr)"/>
+  <text x="265" y="240" font-size="24" font-weight="700">5 + 2 &gt; 6</text>
+  <path d="M395 232H441" fill="none" stroke="#17695d" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round" marker-end="url(#arr)"/>
+  <text x="454" y="239" font-size="21" class="mono">tool_limit</text>
+  <text x="455" y="266" font-size="16" >整批均未执行</text>
+</svg>

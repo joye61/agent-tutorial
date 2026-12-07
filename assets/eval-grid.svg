@@ -1,0 +1,40 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 720 343" width="720" height="343" role="img" aria-labelledby="title desc" xml:lang="zh-CN">
+  <title id="title">五道题，哪一道丢了证据？</title>
+  <desc id="desc">离线原版证据检查结果。前三题成功找到并引用，第四题预期无来源而通过，第五题期望请假制度却没有命中。</desc>
+  <defs>
+    <marker id="arr" viewBox="0 0 8 8" markerWidth="6" markerHeight="6" refX="7" refY="4" orient="auto"><path d="M0 0 8 4 0 8z" fill="#17695d"/></marker>
+    <style>text{font-family:"Microsoft YaHei","PingFang SC","Noto Sans CJK SC",sans-serif;fill:#173e43}.mono{font-family:Consolas,"Liberation Mono",monospace}</style>
+  </defs>
+  <rect x="0" y="0" width="720" height="343" rx="16" fill="#fbfaf3" stroke="none"/>
+  <rect x="26" y="27" width="5" height="25" rx="2" fill="#17695d" stroke="none"/>
+  <text x="44" y="49" font-size="26" font-weight="700">五道题，哪一道丢了证据？</text>
+  <text x="32" y="91" font-size="18" font-weight="700">测试问题</text>
+  <text x="230" y="91" font-size="18" font-weight="700">期望来源</text>
+  <text x="406" y="91" font-size="18" font-weight="700">检索与引用</text>
+  <text x="612" y="91" font-size="18" font-weight="700">判定</text>
+  <rect x="28" y="104" width="664" height="38" rx="5" fill="#edf2ea" stroke="none"/>
+  <text x="38" y="129" font-size="17" >请假审批</text>
+  <text x="230" y="129" font-size="17" >请假</text>
+  <text x="406" y="129" font-size="17" >均有请假来源</text>
+  <text x="612" y="129" font-size="17" font-weight="700">通过</text>
+  <rect x="28" y="148" width="664" height="38" rx="5" fill="#fffefa" stroke="none"/>
+  <text x="38" y="173" font-size="17" >报销材料</text>
+  <text x="230" y="173" font-size="17" >报销</text>
+  <text x="406" y="173" font-size="17" >均有报销来源</text>
+  <text x="612" y="173" font-size="17" font-weight="700">通过</text>
+  <rect x="28" y="192" width="664" height="38" rx="5" fill="#edf2ea" stroke="none"/>
+  <text x="38" y="217" font-size="17" >两项分别找谁</text>
+  <text x="230" y="217" font-size="17" >请假、报销</text>
+  <text x="406" y="217" font-size="17" >两份都在</text>
+  <text x="612" y="217" font-size="17" font-weight="700">通过</text>
+  <rect x="28" y="236" width="664" height="38" rx="5" fill="#fffefa" stroke="none"/>
+  <text x="38" y="261" font-size="17" >火星交通补贴</text>
+  <text x="230" y="261" font-size="17" >空</text>
+  <text x="406" y="261" font-size="17" >均为空</text>
+  <text x="612" y="261" font-size="17" font-weight="700">通过</text>
+  <rect x="28" y="280" width="664" height="38" rx="5" fill="#f5d6c7" stroke="none"/>
+  <text x="38" y="305" font-size="17" >休假申请签字</text>
+  <text x="230" y="305" font-size="17" >请假</text>
+  <text x="406" y="305" font-size="17" >均为空</text>
+  <text x="612" y="305" font-size="17" font-weight="700">漏答</text>
+</svg>

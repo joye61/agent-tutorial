@@ -1,0 +1,33 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 720 337" width="720" height="337" role="img" aria-labelledby="title desc" xml:lang="zh-CN">
+  <title id="title">点了“查制度”，下一帧该看哪里？</title>
+  <desc id="desc">虚构的制度查询界面从搜索页变为结果页。执行器需观察新页面，再据来源判断是否完成。</desc>
+  <defs>
+    <marker id="arr" viewBox="0 0 8 8" markerWidth="6" markerHeight="6" refX="7" refY="4" orient="auto"><path d="M0 0 8 4 0 8z" fill="#17695d"/></marker>
+    <style>text{font-family:"Microsoft YaHei","PingFang SC","Noto Sans CJK SC",sans-serif;fill:#173e43}.mono{font-family:Consolas,"Liberation Mono",monospace}</style>
+  </defs>
+  <rect x="0" y="0" width="720" height="337" rx="16" fill="#fbfaf3" stroke="none"/>
+  <rect x="26" y="27" width="5" height="25" rx="2" fill="#17695d" stroke="none"/>
+  <text x="44" y="49" font-size="26" font-weight="700">点了“查制度”，下一帧该看哪里？</text>
+  <text x="32" y="93" font-size="19" font-weight="700">动作前</text>
+  <rect x="32" y="112" width="294" height="178" rx="10" fill="#fffefa" stroke="#a9bdb3"/>
+  <rect x="32" y="112" width="294" height="31" rx="7" fill="#e0e8dc" stroke="none"/>
+  <circle cx="48" cy="128" r="3.7" fill="#536869"/>
+  <circle cx="61" cy="128" r="3.7" fill="#536869"/>
+  <circle cx="74" cy="128" r="3.7" fill="#536869"/>
+  <text x="391" y="93" font-size="19" font-weight="700">动作后</text>
+  <rect x="391" y="112" width="294" height="178" rx="10" fill="#fffefa" stroke="#a9bdb3"/>
+  <rect x="391" y="112" width="294" height="31" rx="7" fill="#e0e8dc" stroke="none"/>
+  <circle cx="407" cy="128" r="3.7" fill="#536869"/>
+  <circle cx="420" cy="128" r="3.7" fill="#536869"/>
+  <circle cx="433" cy="128" r="3.7" fill="#536869"/>
+  <rect x="50" y="162" width="256" height="37" rx="5" fill="#fbfaf3" stroke="#a9bdb3"/>
+  <text x="63" y="187" font-size="17" >请假审批</text>
+  <rect x="50" y="219" width="107" height="42" rx="9" fill="#d7e9df" stroke="none"/><text x="103.5" y="246" font-size="18" text-anchor="middle" font-weight="700">查制度</text>
+  <path d="M143 244l6 28 6-11 12-3z" fill="none" stroke="#174c50" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" />
+  <path d="M333 202H380" fill="none" stroke="#17695d" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round" marker-end="url(#arr)"/>
+  <text x="407" y="181" font-size="19" font-weight="700">找到 1 条制度</text>
+  <rect x="408" y="199" width="257" height="69" rx="6" fill="#d7e9df" stroke="none"/>
+  <text x="419" y="225" font-size="17" >请假需要直属主管审批。</text>
+  <text x="419" y="250" font-size="16" class="mono">leave-2026</text>
+  <text x="33" y="316" font-size="16" >界面示意。进入结果页后，读取当前内容与来源。</text>
+</svg>

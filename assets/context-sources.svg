@@ -1,0 +1,26 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 720 324" width="720" height="324" role="img" aria-labelledby="title desc" xml:lang="zh-CN">
+  <title id="title">给下一轮模型调用准备什么？</title>
+  <desc id="desc">长期偏好按需读取，业务状态从系统查询，两者与本轮问题一起进入上下文。</desc>
+  <defs>
+    <marker id="arr" viewBox="0 0 8 8" markerWidth="6" markerHeight="6" refX="7" refY="4" orient="auto"><path d="M0 0 8 4 0 8z" fill="#17695d"/></marker>
+    <style>text{font-family:"Microsoft YaHei","PingFang SC","Noto Sans CJK SC",sans-serif;fill:#173e43}.mono{font-family:Consolas,"Liberation Mono",monospace}</style>
+  </defs>
+  <rect x="0" y="0" width="720" height="324" rx="16" fill="#fbfaf3" stroke="none"/>
+  <rect x="26" y="27" width="5" height="25" rx="2" fill="#17695d" stroke="none"/>
+  <text x="44" y="49" font-size="26" font-weight="700">给下一轮模型调用准备什么？</text>
+  <rect x="30" y="83" width="223" height="82" rx="9" fill="#d7e9df" stroke="none"/>
+  <text x="46" y="115" font-size="21" font-weight="700">长期记忆</text>
+  <text x="46" y="145" font-size="18" >偏好：用中文回答</text>
+  <rect x="30" y="199" width="223" height="85" rx="9" fill="#f4ddb4" stroke="none"/>
+  <text x="46" y="232" font-size="21" font-weight="700">业务系统</text>
+  <text x="46" y="262" font-size="18" >草稿 D7：待确认</text>
+  <path d="M260 125H293V160H345" fill="none" stroke="#17695d" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round" marker-end="url(#arr)"/>
+  <path d="M260 242H293V201H345" fill="none" stroke="#17695d" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round" marker-end="url(#arr)"/>
+  <rect x="356" y="85" width="334" height="198" rx="10" fill="#fffefa" stroke="#a9bdb3"/>
+  <text x="376" y="119" font-size="21" font-weight="700">本轮上下文</text>
+  <path d="M376 134H669" fill="none" stroke="#a9bdb3" stroke-width="1" stroke-linecap="round" stroke-linejoin="round" />
+  <text x="377" y="166" font-size="18" >问题：我的草稿提交了吗？</text>
+  <text x="377" y="203" font-size="18" >表达偏好：中文</text>
+  <text x="377" y="240" font-size="18" >最新查到：D7 待确认</text>
+  <text x="33" y="309" font-size="16" >下一轮再问状态时，重新读取业务记录。</text>
+</svg>

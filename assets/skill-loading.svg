@@ -1,0 +1,29 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 720 327" width="720" height="327" role="img" aria-labelledby="title desc" xml:lang="zh-CN">
+  <title id="title">报销手册什么时候翻到哪一页？</title>
+  <desc id="desc">发现阶段读取名称和用途，任务相关时加载正文，只有需要核对字段时才打开参考文件。</desc>
+  <defs>
+    <marker id="arr" viewBox="0 0 8 8" markerWidth="6" markerHeight="6" refX="7" refY="4" orient="auto"><path d="M0 0 8 4 0 8z" fill="#17695d"/></marker>
+    <style>text{font-family:"Microsoft YaHei","PingFang SC","Noto Sans CJK SC",sans-serif;fill:#173e43}.mono{font-family:Consolas,"Liberation Mono",monospace}</style>
+  </defs>
+  <rect x="0" y="0" width="720" height="327" rx="16" fill="#fbfaf3" stroke="none"/>
+  <rect x="26" y="27" width="5" height="25" rx="2" fill="#17695d" stroke="none"/>
+  <text x="44" y="49" font-size="26" font-weight="700">报销手册什么时候翻到哪一页？</text>
+  <rect x="33" y="93" width="179" height="155" rx="9" fill="#d7e9df" stroke="none"/>
+  <text x="48" y="128" font-size="21" font-weight="700">技能目录</text>
+  <text x="48" y="169" font-size="17" class="mono">expense-check</text>
+  <text x="48" y="202" font-size="17" >用途：核对材料</text>
+  <path d="M218 167H257" fill="none" stroke="#17695d" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round" marker-end="url(#arr)"/>
+  <rect x="269" y="78" width="181" height="191" rx="8" fill="#fffefa" stroke="#a9bdb3"/>
+  <text x="285" y="115" font-size="21" font-weight="700">正文步骤</text>
+  <text x="285" y="151" font-size="17" class="mono">SKILL.md</text>
+  <path d="M286 171H428" fill="none" stroke="#a9bdb3" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" />
+  <path d="M286 186H412" fill="none" stroke="#a9bdb3" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" />
+  <text x="285" y="231" font-size="17" >先查有效制度</text>
+  <path d="M455 167H492" fill="none" stroke="#17695d" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round" marker-end="url(#arr)"/>
+  <rect x="504" y="94" width="185" height="154" rx="9" fill="#f4ddb4" stroke="none"/>
+  <text x="520" y="129" font-size="21" font-weight="700">参考资料</text>
+  <text x="520" y="167" font-size="17" class="mono">references/</text>
+  <text x="520" y="203" font-size="17" >发票字段说明</text>
+  <text x="244" y="295" font-size="16" text-anchor="middle">任务匹配才展开正文</text>
+  <text x="496" y="295" font-size="16" text-anchor="middle">需核对字段时再读</text>
+</svg>

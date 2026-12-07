@@ -1,0 +1,51 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 720 310" width="720" height="310" role="img" aria-labelledby="title desc" xml:lang="zh-CN">
+  <title id="title">用户插话后，旧音频怎么办？</title>
+  <desc id="desc">按时间从左到右，第一轮播报在插话处停止，晚到的旧片段丢弃，第二轮的回答独立播放。</desc>
+  <defs>
+    <marker id="arr" viewBox="0 0 8 8" markerWidth="6" markerHeight="6" refX="7" refY="4" orient="auto"><path d="M0 0 8 4 0 8z" fill="#17695d"/></marker>
+    <style>text{font-family:"Microsoft YaHei","PingFang SC","Noto Sans CJK SC",sans-serif;fill:#173e43}.mono{font-family:Consolas,"Liberation Mono",monospace}</style>
+  </defs>
+  <rect x="0" y="0" width="720" height="310" rx="16" fill="#fbfaf3" stroke="none"/>
+  <rect x="26" y="27" width="5" height="25" rx="2" fill="#17695d" stroke="none"/>
+  <text x="44" y="49" font-size="26" font-weight="700">用户插话后，旧音频怎么办？</text>
+  <text x="29" y="114" font-size="18" font-weight="700">用户</text>
+  <path d="M127 110H687" fill="none" stroke="#a9bdb3" stroke-width="1.2" stroke-linecap="round" stroke-linejoin="round" />
+  <text x="29" y="180" font-size="18" font-weight="700">回答 1</text>
+  <path d="M127 176H687" fill="none" stroke="#a9bdb3" stroke-width="1.2" stroke-linecap="round" stroke-linejoin="round" />
+  <text x="29" y="247" font-size="18" font-weight="700">回答 2</text>
+  <path d="M127 243H687" fill="none" stroke="#a9bdb3" stroke-width="1.2" stroke-linecap="round" stroke-linejoin="round" />
+  <rect x="140" y="89" width="127" height="40" rx="9" fill="#f4ddb4" stroke="none"/><text x="203.5" y="115" font-size="16" text-anchor="middle" font-weight="700">问报销材料</text>
+  <rect x="375" y="89" width="177" height="40" rx="9" fill="#f4ddb4" stroke="none"/><text x="463.5" y="115" font-size="16" text-anchor="middle" font-weight="700">插话：多久能到账？</text>
+  <rect x="212" y="158" width="160" height="36" rx="6" fill="#d7e9df" stroke="none"/>
+  <path d="M218 173.5v5" fill="none" stroke="#17695d" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" />
+  <path d="M224.3 170v12" fill="none" stroke="#17695d" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" />
+  <path d="M230.6 172.5v7" fill="none" stroke="#17695d" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" />
+  <path d="M236.9 166.5v19" fill="none" stroke="#17695d" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" />
+  <path d="M243.2 170.5v11" fill="none" stroke="#17695d" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" />
+  <path d="M249.5 168.5v15" fill="none" stroke="#17695d" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" />
+  <path d="M255.8 173.5v5" fill="none" stroke="#17695d" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" />
+  <path d="M262.1 170v12" fill="none" stroke="#17695d" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" />
+  <path d="M268.4 172.5v7" fill="none" stroke="#17695d" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" />
+  <path d="M274.7 166.5v19" fill="none" stroke="#17695d" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" />
+  <path d="M281 170.5v11" fill="none" stroke="#17695d" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" />
+  <path d="M287.3 168.5v15" fill="none" stroke="#17695d" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" />
+  <path d="M293.6 173.5v5" fill="none" stroke="#17695d" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" />
+  <path d="M299.9 170v12" fill="none" stroke="#17695d" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" />
+  <path d="M306.2 172.5v7" fill="none" stroke="#17695d" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" />
+  <path d="M312.5 166.5v19" fill="none" stroke="#17695d" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" />
+  <path d="M318.8 170.5v11" fill="none" stroke="#17695d" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" />
+  <path d="M325.1 168.5v15" fill="none" stroke="#17695d" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" />
+  <path d="M331.4 173.5v5" fill="none" stroke="#17695d" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" />
+  <path d="M337.7 170v12" fill="none" stroke="#17695d" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" />
+  <path d="M344 172.5v7" fill="none" stroke="#17695d" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" />
+  <path d="M350.29999999999995 166.5v19" fill="none" stroke="#17695d" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" />
+  <path d="M356.6 170.5v11" fill="none" stroke="#17695d" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" />
+  <path d="M362.9 168.5v15" fill="none" stroke="#17695d" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" />
+  <path d="M374 137V268" fill="none" stroke="#913d32" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" stroke-dasharray="4 4"/>
+  <text x="388" y="181" font-size="17" font-weight="700">停止</text>
+  <rect x="487" y="157" width="161" height="38" rx="9" fill="#f5d6c7" stroke="none"/>
+  <text x="567" y="182" font-size="16" text-anchor="middle">旧片段晚到：丢弃</text>
+  <rect x="505" y="224" width="176" height="39" rx="9" fill="#d7e9df" stroke="none"/><text x="593" y="249.5" font-size="16" text-anchor="middle" font-weight="700">按新问题回答</text>
+  <path d="M129 284H679" fill="none" stroke="#17695d" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round" marker-end="url(#arr)"/>
+  <text x="32" y="291" font-size="16" >时间</text>
+</svg>

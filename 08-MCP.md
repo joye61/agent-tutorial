@@ -45,12 +45,20 @@ flowchart LR
 
 ## 别把版本和传输搞混
 
-MCP 规范有版本（本轮核对为 **2026-07-28**）。老教程里的写法可能已经过时。
+本教程核对的协议版本为 **2026-07-28**。这版采用无状态请求，移除了旧版的 `initialize` / `initialized` 握手和 HTTP 的 `Mcp-Session-Id`。需要预先了解服务能力时可用 `server/discover`。要跨调用保留报销草稿，用显式草稿 ID，并在每次访问时校验身份。[规范版本](https://modelcontextprotocol.io/specification/versioning) · [本版变更](https://blog.modelcontextprotocol.io/posts/2026-07-28/)
 
 - 传输方式主要是：本机 `stdio`、远程 Streamable HTTP。
 - 别把"SDK 的版本号"当成"协议版本"，两码事。
 
 刚入门不用自己写协议报文，挑个支持对应版本的 SDK，看"发现 → 列工具 → 调用 → 报错"这四步能不能跑通就行。
+
+## 把本地检索换成远程服务
+
+先限定只读制度服务，用 `tools/list` 找到 `search_docs` 并核对输入 schema。模型填好参数后，宿主通过 `tools/call` 请求服务端。把返回内容转成主例已有的 `{ ok, documents }` 契约，区分协议错误、工具报告执行失败、成功但命中为空。回到第 4 章的循环时，仍用原模型请求的 `call_id` 配对。用“请假”、未知制度、未授权用户各走一次，分别应得到带来源的证据、空结果和访问拒绝。
+
+![模型侧用 call_id 配对工具回执，宿主和 MCP 服务通过 JSON-RPC 请求 id 配对应答](assets/mcp-identifiers.svg)
+
+从最下方的回执向上倒查：宿主收到远程响应 `id = 7` 后，找回它对应的模型请求，再用原 `call_id = a` 回传结果。同时有两个查询在途时，也能按各自的配对关系处理先到的响应。
 
 ## 工具多，不代表都能用
 

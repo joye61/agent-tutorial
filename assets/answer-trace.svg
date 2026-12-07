@@ -1,0 +1,28 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 322" width="800" height="322" role="img" aria-labelledby="title desc" lang="zh-CN">
+  <title id="title">一次问答，两次模型调用</title>
+  <desc id="desc">第一次调用提出检索请求。程序返回制度原文与来源。第二次调用根据证据回答。</desc>
+  <defs>
+    <marker id="arrow" viewBox="0 0 8 8" markerWidth="7" markerHeight="7" refX="7" refY="4" orient="auto"><path d="M0 0 8 4 0 8z" fill="#497575"/></marker>
+    <style>
+      text {font-family:"Microsoft YaHei","PingFang SC","Noto Sans CJK SC",sans-serif; fill:#173b43}
+      .title {font-size:32px;font-weight:700}.head {font-size:22px;font-weight:700}.body {font-size:18px}
+      .code {font:16px Consolas,Menlo,monospace;fill:#415d62}
+      .paper {fill:#fffdf7;stroke:#d3d8c8;stroke-width:1.5}.arrow {fill:none;stroke:#497575;stroke-width:2.5;marker-end:url(#arrow)}
+    </style>
+  </defs>
+  <rect width="800" height="322" rx="18" fill="#f4f2e8"/>
+  <text x="34" y="52" class="title">“请假找谁批？”</text>
+  <text x="36" y="85" class="body">沿着一次运行记录，找到答案的出处。</text>
+  <path class="arrow" d="M252 194h26"/><path class="arrow" d="M518 194h26"/>
+  <rect class="paper" x="30" y="112" width="220" height="177" rx="12"/>
+  <rect x="48" y="130" width="48" height="31" rx="7" fill="#cfe8df"/><path d="m60 160-4 9 14-8" fill="#cfe8df"/>
+  <g fill="#287268"><circle cx="59" cy="145" r="2.5"/><circle cx="71" cy="145" r="2.5"/><circle cx="83" cy="145" r="2.5"/></g>
+  <text x="48" y="199" class="head">模型请求查制度</text><text x="48" y="235" class="code">search_docs</text><text x="48" y="262" class="body">检索词含“请假”</text>
+  <rect class="paper" x="282" y="112" width="234" height="177" rx="12"/>
+  <rect x="303" y="137" width="41" height="30" rx="3" fill="#efd19a"/><rect x="309" y="129" width="41" height="30" rx="3" fill="#fff4d6" stroke="#a37538"/>
+  <path d="M316 138h25m-25 8h18" stroke="#a37538" stroke-width="2"/>
+  <text x="300" y="199" class="head">程序查到原文</text><text x="300" y="235" class="code">leave-2026</text><text x="300" y="262" class="body">“需要直属主管审批”</text>
+  <rect x="548" y="112" width="222" height="177" rx="12" fill="#174c50"/>
+  <path d="M569 132h37v29h-28l-9 7z" fill="#d7ebde"/><path d="m577 146 5 5 12-12" fill="none" stroke="#23645b" stroke-width="3"/>
+  <text x="566" y="199" class="head" style="fill:#fffdf7">模型带来源回答</text><text x="566" y="235" class="body" style="fill:#fffdf7">找直属主管审批。</text><text x="566" y="262" class="code" style="fill:#c8e5d9">[leave-2026]</text>
+</svg>

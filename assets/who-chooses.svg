@@ -1,0 +1,29 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 720 326" width="720" height="326" role="img" aria-labelledby="title desc" xml:lang="zh-CN">
+  <title id="title">下一步由谁决定？</title>
+  <desc id="desc">单次问答只生成回答，固定流程按预设步骤走，Agent 则能根据检索观察选择再查或回答。</desc>
+  <defs>
+    <marker id="arr" viewBox="0 0 8 8" markerWidth="6" markerHeight="6" refX="7" refY="4" orient="auto"><path d="M0 0 8 4 0 8z" fill="#17695d"/></marker>
+    <style>text{font-family:"Microsoft YaHei","PingFang SC","Noto Sans CJK SC",sans-serif;fill:#173e43}.mono{font-family:Consolas,"Liberation Mono",monospace}</style>
+  </defs>
+  <rect x="0" y="0" width="720" height="326" rx="16" fill="#fbfaf3" stroke="none"/>
+  <rect x="26" y="27" width="5" height="25" rx="2" fill="#17695d" stroke="none"/>
+  <text x="44" y="49" font-size="26" font-weight="700">下一步由谁决定？</text>
+  <text x="30" y="105" font-size="21" font-weight="700">单次问答</text>
+  <rect x="172" y="74" width="130" height="45" rx="9" fill="#d7e9df" stroke="none"/><text x="237" y="102.5" font-size="18" text-anchor="middle" font-weight="700">收到问题</text>
+  <path d="M309 97H372" fill="none" stroke="#17695d" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round" marker-end="url(#arr)"/>
+  <rect x="382" y="74" width="132" height="45" rx="9" fill="#d7e9df" stroke="none"/><text x="448" y="102.5" font-size="18" text-anchor="middle" font-weight="700">生成回答</text>
+  <text x="30" y="172" font-size="21" font-weight="700">固定流程</text>
+  <rect x="172" y="142" width="130" height="45" rx="9" fill="#d7e9df" stroke="none"/><text x="237" y="170.5" font-size="18" text-anchor="middle" font-weight="700">收集材料</text>
+  <path d="M309 165H372" fill="none" stroke="#17695d" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round" marker-end="url(#arr)"/>
+  <rect x="382" y="142" width="132" height="45" rx="9" fill="#d7e9df" stroke="none"/><text x="448" y="170.5" font-size="18" text-anchor="middle" font-weight="700">程序校验</text>
+  <path d="M521 165H561" fill="none" stroke="#17695d" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round" marker-end="url(#arr)"/>
+  <rect x="570" y="142" width="122" height="45" rx="9" fill="#d7e9df" stroke="none"/><text x="631" y="170.5" font-size="18" text-anchor="middle" font-weight="700">生成草稿</text>
+  <text x="30" y="242" font-size="21" font-weight="700">Agent</text>
+  <rect x="172" y="211" width="130" height="45" rx="9" fill="#d7e9df" stroke="none"/><text x="237" y="239.5" font-size="18" text-anchor="middle" font-weight="700">查看证据</text>
+  <path d="M309 234H372" fill="none" stroke="#17695d" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round" marker-end="url(#arr)"/>
+  <rect x="382" y="211" width="132" height="45" rx="9" fill="#f4ddb4" stroke="none"/><text x="448" y="239.5" font-size="18" text-anchor="middle" font-weight="700">选下一步</text>
+  <path d="M521 234H561" fill="none" stroke="#17695d" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round" marker-end="url(#arr)"/>
+  <rect x="570" y="211" width="122" height="45" rx="9" fill="#d7e9df" stroke="none"/><text x="631" y="239.5" font-size="18" text-anchor="middle" font-weight="700">回答</text>
+  <path d="M450 258V292H237V262" fill="none" stroke="#17695d" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round" marker-end="url(#arr)"/>
+  <text x="345" y="314" font-size="16" text-anchor="middle">缺证据时再查一次</text>
+</svg>

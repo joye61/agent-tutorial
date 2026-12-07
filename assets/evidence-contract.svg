@@ -1,0 +1,25 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 720 306" width="720" height="306" role="img" aria-labelledby="title desc" xml:lang="zh-CN">
+  <title id="title">给“年假五天”做两次检查</title>
+  <desc id="desc">一个字段齐全的示例能通过格式检查，但制度原文未给天数，结论需要改写。</desc>
+  <defs>
+    <marker id="arr" viewBox="0 0 8 8" markerWidth="6" markerHeight="6" refX="7" refY="4" orient="auto"><path d="M0 0 8 4 0 8z" fill="#17695d"/></marker>
+    <style>text{font-family:"Microsoft YaHei","PingFang SC","Noto Sans CJK SC",sans-serif;fill:#173e43}.mono{font-family:Consolas,"Liberation Mono",monospace}</style>
+  </defs>
+  <rect x="0" y="0" width="720" height="306" rx="16" fill="#fbfaf3" stroke="none"/>
+  <rect x="26" y="27" width="5" height="25" rx="2" fill="#17695d" stroke="none"/>
+  <text x="44" y="49" font-size="26" font-weight="700">给“年假五天”做两次检查</text>
+  <rect x="29" y="79" width="282" height="191" rx="9" fill="#fffefa" stroke="#a9bdb3"/>
+  <text x="48" y="114" font-size="21" font-weight="700">候选答复</text>
+  <path d="M48 129H291" fill="none" stroke="#a9bdb3" stroke-width="1" stroke-linecap="round" stroke-linejoin="round" />
+  <text x="48" y="154" font-size="16" class="mono">answer</text>
+  <text x="48" y="184" font-size="21" font-weight="700">“年假有五天。”</text>
+  <text x="48" y="219" font-size="16" class="mono">sourceIds</text>
+  <text x="48" y="246" font-size="16" class="mono">["leave-2026"]</text>
+  <path d="M317 169H362" fill="none" stroke="#17695d" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round" marker-end="url(#arr)"/>
+  <rect x="374" y="80" width="315" height="82" rx="9" fill="#d7e9df" stroke="none"/>
+  <text x="392" y="112" font-size="21" font-weight="700">字段检查通过</text>
+  <text x="392" y="141" font-size="17" >字符串与来源数组都符合约定。</text>
+  <rect x="374" y="180" width="315" height="89" rx="9" fill="#f5d6c7" stroke="none"/>
+  <text x="392" y="212" font-size="21" font-weight="700">证据核对失败</text>
+  <text x="392" y="241" font-size="17" >制度只写了审批人，未规定天数。</text>
+</svg>

@@ -1,0 +1,27 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 720 294" width="720" height="294" role="img" aria-labelledby="title desc" xml:lang="zh-CN">
+  <title id="title">同一道题，改动前后应该差在哪？</title>
+  <desc id="desc">休假申请找谁签字在原版未命中。在检索层增加休假别名后，检索和引用均应包含 leave-2026。题集与期望保持相同。</desc>
+  <defs>
+    <marker id="arr" viewBox="0 0 8 8" markerWidth="6" markerHeight="6" refX="7" refY="4" orient="auto"><path d="M0 0 8 4 0 8z" fill="#17695d"/></marker>
+    <style>text{font-family:"Microsoft YaHei","PingFang SC","Noto Sans CJK SC",sans-serif;fill:#173e43}.mono{font-family:Consolas,"Liberation Mono",monospace}</style>
+  </defs>
+  <rect x="0" y="0" width="720" height="294" rx="16" fill="#fbfaf3" stroke="none"/>
+  <rect x="26" y="27" width="5" height="25" rx="2" fill="#17695d" stroke="none"/>
+  <text x="44" y="49" font-size="26" font-weight="700">同一道题，改动前后应该差在哪？</text>
+  <text x="32" y="86" font-size="18" >评估题：休假申请找谁签字？</text>
+  <text x="34" y="130" font-size="17" font-weight="700">对照项</text>
+  <text x="237" y="130" font-size="17" font-weight="700">原版</text>
+  <text x="449" y="130" font-size="17" font-weight="700">完成实验后</text>
+  <rect x="31" y="143" width="658" height="36" rx="5" fill="#fffefa" stroke="none"/>
+  <text x="42" y="167" font-size="17" >期望来源</text>
+  <text x="237" y="167" font-size="17" class="mono">leave-2026</text>
+  <text x="449" y="167" font-size="17" class="mono">leave-2026</text>
+  <rect x="31" y="187" width="658" height="36" rx="5" fill="#d7e9df" stroke="none"/>
+  <text x="42" y="211" font-size="17" >实际检索</text>
+  <text x="237" y="211" font-size="17" class="mono">[]</text>
+  <text x="449" y="211" font-size="17" class="mono">leave-2026</text>
+  <rect x="31" y="231" width="658" height="36" rx="5" fill="#e8eee6" stroke="none"/>
+  <text x="42" y="255" font-size="17" >回答引用</text>
+  <text x="237" y="255" font-size="17" class="mono">[]</text>
+  <text x="449" y="255" font-size="17" class="mono">leave-2026</text>
+</svg>

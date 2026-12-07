@@ -96,7 +96,10 @@ export async function runAgent({ question, respond, maxTurns = 4, maxToolCalls =
     for (const call of calls) {
       const result = executeTool(call);
       toolCalls += 1;
-      trace.push({ turn, tool: call.name, callId: call.call_id, ok: result.ok });
+      trace.push({
+        turn, tool: call.name, callId: call.call_id, ok: result.ok,
+        ...(result.ok ? { sourceIds: result.documents.map(doc => doc.id) } : { error: result.error }),
+      });
       input.push({
         type: 'function_call_output',
         call_id: call.call_id,

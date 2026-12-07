@@ -15,9 +15,25 @@ expense-check/
     validate-fields.mjs   # 可选的脚本
 ```
 
-`SKILL.md` 开头一般有 `name`（名字）和 `description`（什么时候用它），正文写具体步骤。
+按 Agent Skills 规范，`SKILL.md` 开头的 YAML 元数据必须包含 `name` 和 `description`，名字与父目录一致。上例最小可写成下面这样。[Agent Skills 文件规范](https://agentskills.io/specification)
+
+```markdown
+---
+name: expense-check
+description: 核对虚构报销制度所需材料。用户问发票或用途说明时使用。
+---
+
+按当前用户权限检索有效制度，列出已提供与待补的材料。
+对缺失字段向用户追问，回答末尾附上制度来源。
+```
+
+用两道题试触发边界：“这张报销单缺什么材料？”应加载步骤，“请假找谁批？”应继续走普通检索。若两题都触发，先收窄用途说明。
 
 ## 关键想法：用到才翻
+
+![宿主先给模型技能名称和用途，任务匹配后加载 SKILL.md，核对具体字段时再取参考文件](assets/skill-loading.svg)
+
+假设问题是“报销要带哪些材料”，先用目录选中报销手册。如果正文和制度已经足以回答，阅读就可以停在中间那一页。用户进一步要求逐项核对发票时，才需要右边的字段说明。
 
 两种做法对比：
 

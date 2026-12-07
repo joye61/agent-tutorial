@@ -1,0 +1,34 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 720 329" width="720" height="329" role="img" aria-labelledby="title desc" xml:lang="zh-CN">
+  <title id="title">照片里能读出什么？</title>
+  <desc id="desc">教学票面显示金额 86.00 元，用途区域被遮挡。用户另行口述买办公耗材，两个来源应分别记录。</desc>
+  <defs>
+    <marker id="arr" viewBox="0 0 8 8" markerWidth="6" markerHeight="6" refX="7" refY="4" orient="auto"><path d="M0 0 8 4 0 8z" fill="#17695d"/></marker>
+    <style>text{font-family:"Microsoft YaHei","PingFang SC","Noto Sans CJK SC",sans-serif;fill:#173e43}.mono{font-family:Consolas,"Liberation Mono",monospace}</style>
+  </defs>
+  <rect x="0" y="0" width="720" height="329" rx="16" fill="#fbfaf3" stroke="none"/>
+  <rect x="26" y="27" width="5" height="25" rx="2" fill="#17695d" stroke="none"/>
+  <text x="44" y="49" font-size="26" font-weight="700">照片里能读出什么？</text>
+  <rect x="33" y="77" width="297" height="215" rx="3" fill="#fffefa" stroke="#a9bdb3"/>
+  <text x="51" y="113" font-size="20" font-weight="700">票据局部</text>
+  <text x="230" y="111" font-size="15" >虚构样张</text>
+  <path d="M49 129H312" fill="none" stroke="#a9bdb3" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" stroke-dasharray="4 4"/>
+  <text x="52" y="166" font-size="18" >金额（元）</text>
+  <text x="191" y="167" font-size="24" font-weight="700">86.00</text>
+  <text x="51" y="218" font-size="18" >用途</text>
+  <rect x="112" y="191" width="195" height="45" rx="6" fill="#d4d0c4" stroke="none"/>
+  <path d="M123 227l12-24" fill="none" stroke="#ada99e" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" />
+  <path d="M145 227l12-24" fill="none" stroke="#ada99e" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" />
+  <path d="M167 227l12-24" fill="none" stroke="#ada99e" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" />
+  <path d="M189 227l12-24" fill="none" stroke="#ada99e" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" />
+  <path d="M211 227l12-24" fill="none" stroke="#ada99e" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" />
+  <path d="M233 227l12-24" fill="none" stroke="#ada99e" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" />
+  <path d="M255 227l12-24" fill="none" stroke="#ada99e" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" />
+  <path d="M277 227l12-24" fill="none" stroke="#ada99e" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" />
+  <text x="52" y="266" font-size="16" class="mono">photo-1</text>
+  <rect x="372" y="89" width="318" height="94" rx="9" fill="#d7e9df" stroke="none"/>
+  <text x="389" y="120" font-size="21" font-weight="700">用户口述</text>
+  <text x="389" y="157" font-size="19" >“买办公耗材。”</text>
+  <path d="M399 183l-9 17 32-17" fill="none" stroke="#17695d" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" />
+  <text x="389" y="227" font-size="17" class="mono">utterance-1</text>
+  <text x="389" y="261" font-size="17" >用途说明来自这一轮口述。</text>
+</svg>

@@ -1,0 +1,26 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 720 319" width="720" height="319" role="img" aria-labelledby="title desc" xml:lang="zh-CN">
+  <title id="title">委托和移交，最后由谁回复？</title>
+  <desc id="desc">上轨中专员把结果交回主 Agent。下轨中主 Agent 将对话移交专员，专员继续接待用户。</desc>
+  <defs>
+    <marker id="arr" viewBox="0 0 8 8" markerWidth="6" markerHeight="6" refX="7" refY="4" orient="auto"><path d="M0 0 8 4 0 8z" fill="#17695d"/></marker>
+    <style>text{font-family:"Microsoft YaHei","PingFang SC","Noto Sans CJK SC",sans-serif;fill:#173e43}.mono{font-family:Consolas,"Liberation Mono",monospace}</style>
+  </defs>
+  <rect x="0" y="0" width="720" height="319" rx="16" fill="#fbfaf3" stroke="none"/>
+  <rect x="26" y="27" width="5" height="25" rx="2" fill="#17695d" stroke="none"/>
+  <text x="44" y="49" font-size="26" font-weight="700">委托和移交，最后由谁回复？</text>
+  <text x="29" y="116" font-size="21" font-weight="700">作为工具</text>
+  <rect x="148" y="85" width="136" height="48" rx="9" fill="#d7e9df" stroke="none"/><text x="216" y="115" font-size="18" text-anchor="middle" font-weight="700">主 Agent</text>
+  <path d="M292 109H337" fill="none" stroke="#17695d" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round" marker-end="url(#arr)"/>
+  <rect x="347" y="85" width="131" height="48" rx="9" fill="#f4ddb4" stroke="none"/><text x="412.5" y="115" font-size="18" text-anchor="middle" font-weight="700">检索专员</text>
+  <path d="M411 141V165H216V141" fill="none" stroke="#17695d" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round" marker-end="url(#arr)"/>
+  <text x="322" y="190" font-size="16" text-anchor="middle">返回证据</text>
+  <path d="M178 139V209H617V140" fill="none" stroke="#17695d" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round" marker-end="url(#arr)"/>
+  <rect x="546" y="85" width="143" height="48" rx="9" fill="#d7e9df" stroke="none"/><text x="617.5" y="115" font-size="18" text-anchor="middle" font-weight="700">主 Agent 回复</text>
+  <path d="M30 226H687" fill="none" stroke="#a9bdb3" stroke-width="1" stroke-linecap="round" stroke-linejoin="round" />
+  <text x="29" y="277" font-size="21" font-weight="700">移交对话</text>
+  <rect x="148" y="248" width="136" height="48" rx="9" fill="#d7e9df" stroke="none"/><text x="216" y="278" font-size="18" text-anchor="middle" font-weight="700">主 Agent</text>
+  <path d="M292 272H337" fill="none" stroke="#17695d" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round" marker-end="url(#arr)"/>
+  <rect x="347" y="248" width="131" height="48" rx="9" fill="#f4ddb4" stroke="none"/><text x="412.5" y="278" font-size="18" text-anchor="middle" font-weight="700">接待专员</text>
+  <path d="M486 272H536" fill="none" stroke="#17695d" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round" marker-end="url(#arr)"/>
+  <rect x="546" y="248" width="143" height="48" rx="9" fill="#d7e9df" stroke="none"/><text x="617.5" y="278" font-size="18" text-anchor="middle" font-weight="700">专员回复</text>
+</svg>

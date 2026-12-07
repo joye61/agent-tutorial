@@ -1,0 +1,25 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 720 315" width="720" height="315" role="img" aria-labelledby="title desc" xml:lang="zh-CN">
+  <title id="title">项目约定如何变成一次实际操作？</title>
+  <desc id="desc">项目说明进入模型上下文。模型提出动作，执行器根据配置校验权限，然后只在授权工作区内操作。</desc>
+  <defs>
+    <marker id="arr" viewBox="0 0 8 8" markerWidth="6" markerHeight="6" refX="7" refY="4" orient="auto"><path d="M0 0 8 4 0 8z" fill="#17695d"/></marker>
+    <style>text{font-family:"Microsoft YaHei","PingFang SC","Noto Sans CJK SC",sans-serif;fill:#173e43}.mono{font-family:Consolas,"Liberation Mono",monospace}</style>
+  </defs>
+  <rect x="0" y="0" width="720" height="315" rx="16" fill="#fbfaf3" stroke="none"/>
+  <rect x="26" y="27" width="5" height="25" rx="2" fill="#17695d" stroke="none"/>
+  <text x="44" y="49" font-size="26" font-weight="700">项目约定如何变成一次实际操作？</text>
+  <rect x="30" y="91" width="169" height="83" rx="9" fill="#fffefa" stroke="#a9bdb3"/>
+  <text x="43" y="121" font-size="19" class="mono">AGENTS.md</text>
+  <text x="43" y="153" font-size="17" >项目测试命令</text>
+  <path d="M206 132H244" fill="none" stroke="#17695d" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round" marker-end="url(#arr)"/>
+  <rect x="256" y="108" width="128" height="49" rx="9" fill="#d7e9df" stroke="none"/><text x="320" y="138.5" font-size="18" text-anchor="middle" font-weight="700">模型读说明</text>
+  <path d="M391 132H428" fill="none" stroke="#17695d" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round" marker-end="url(#arr)"/>
+  <rect x="439" y="77" width="251" height="202" rx="9" fill="#d7e9df" stroke="none"/>
+  <text x="458" y="113" font-size="21" font-weight="700">执行器</text>
+  <path d="M458 126H669" fill="none" stroke="#17695d" stroke-width="1" stroke-linecap="round" stroke-linejoin="round" />
+  <text x="458" y="157" font-size="18" >核对动作与工作区</text>
+  <path d="M559 170V192" fill="none" stroke="#17695d" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round" marker-end="url(#arr)"/>
+  <rect x="461" y="202" width="207" height="52" rx="9" fill="#fffefa" stroke="none"/><text x="564.5" y="234" font-size="18" text-anchor="middle" font-weight="700">沙箱内运行测试</text>
+  <text x="36" y="223" font-size="18" >模型可以提出测试请求。</text>
+  <text x="36" y="256" font-size="18" >可读写的目录由执行环境限定。</text>
+</svg>

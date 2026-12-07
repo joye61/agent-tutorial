@@ -1,0 +1,33 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 720 362" width="720" height="362" role="img" aria-labelledby="title desc" xml:lang="zh-CN">
+  <title id="title">从一个失败现象找到下一章</title>
+  <desc id="desc">从运行记录开始，看检索结果、引用、工具参数或任务状态，选读对应章节再回到第十五章复测。</desc>
+  <defs>
+    <marker id="arr" viewBox="0 0 8 8" markerWidth="6" markerHeight="6" refX="7" refY="4" orient="auto"><path d="M0 0 8 4 0 8z" fill="#17695d"/></marker>
+    <style>text{font-family:"Microsoft YaHei","PingFang SC","Noto Sans CJK SC",sans-serif;fill:#173e43}.mono{font-family:Consolas,"Liberation Mono",monospace}</style>
+  </defs>
+  <rect x="0" y="0" width="720" height="362" rx="16" fill="#fbfaf3" stroke="none"/>
+  <rect x="26" y="27" width="5" height="25" rx="2" fill="#17695d" stroke="none"/>
+  <text x="44" y="49" font-size="26" font-weight="700">从一个失败现象找到下一章</text>
+  <rect x="29" y="138" width="165" height="106" rx="9" fill="#d7e9df" stroke="none"/>
+  <text x="45" y="179" font-size="21" font-weight="700">留一条失败</text>
+  <text x="45" y="213" font-size="18" >打开运行记录</text>
+  <path d="M195 191H222M222 104V281" fill="none" stroke="#17695d" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" />
+  <path d="M222 104H250" fill="none" stroke="#17695d" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round" marker-end="url(#arr)"/>
+  <text x="264" y="110" font-size="18" >没找到资料</text>
+  <rect x="415" y="82" width="276" height="43" rx="7" fill="#fffefa" stroke="#a9bdb3"/>
+  <text x="429" y="110" font-size="17" font-weight="700">06 · 检索与分块</text>
+  <path d="M222 163H250" fill="none" stroke="#17695d" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round" marker-end="url(#arr)"/>
+  <text x="264" y="169" font-size="18" >有资料却答错</text>
+  <rect x="415" y="141" width="276" height="43" rx="7" fill="#fffefa" stroke="#a9bdb3"/>
+  <text x="429" y="169" font-size="17" font-weight="700">03 / 07 · 契约与上下文</text>
+  <path d="M222 222H250" fill="none" stroke="#17695d" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round" marker-end="url(#arr)"/>
+  <text x="264" y="228" font-size="18" >工具请求被拒</text>
+  <rect x="415" y="200" width="276" height="43" rx="7" fill="#fffefa" stroke="#a9bdb3"/>
+  <text x="429" y="228" font-size="17" font-weight="700">05 · 参数与权限</text>
+  <path d="M222 281H250" fill="none" stroke="#17695d" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round" marker-end="url(#arr)"/>
+  <text x="264" y="287" font-size="18" >中断后丢进度</text>
+  <rect x="415" y="259" width="276" height="43" rx="7" fill="#fffefa" stroke="#a9bdb3"/>
+  <text x="429" y="287" font-size="17" font-weight="700">07 / 12 · 状态与恢复</text>
+  <path d="M31 319H689" fill="none" stroke="#a9bdb3" stroke-width="1" stroke-linecap="round" stroke-linejoin="round" />
+  <text x="35" y="346" font-size="17" >改完后带原题回到第 15 章，再测一次。</text>
+</svg>

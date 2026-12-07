@@ -1,0 +1,24 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 360" width="800" height="360" role="img" aria-labelledby="title desc" lang="zh-CN">
+  <title id="title">回执丢失后怎么恢复</title>
+  <desc id="desc">提交前记录动作键。回执丢失后先查询业务系统，已受理则保存回执，结果未知则等待核对。</desc>
+  <defs>
+    <marker id="arrow" viewBox="0 0 8 8" markerWidth="7" markerHeight="7" refX="7" refY="4" orient="auto"><path d="M0 0 8 4 0 8z" fill="#497575"/></marker>
+    <style>
+      text {font-family:"Microsoft YaHei","PingFang SC","Noto Sans CJK SC",sans-serif; fill:#173b43}
+      .title {font-size:32px;font-weight:700}.head {font-size:22px;font-weight:700}.body {font-size:18px}
+      .code {font:16px Consolas,Menlo,monospace;fill:#415d62}
+      .paper {fill:#fffdf7;stroke:#d3d8c8;stroke-width:1.5}.arrow {fill:none;stroke:#497575;stroke-width:2.5;marker-end:url(#arrow)}
+    </style>
+  </defs>
+  <rect width="800" height="360" rx="18" fill="#f4f2e8"/>
+  <text x="32" y="52" class="title">提交后断线，下一步做什么？</text>
+  <text x="34" y="85" class="body">报销草稿 D7 已获确认，服务端在提交前保存了动作键 K7。</text>
+  <rect class="paper" x="32" y="121" width="174" height="105" rx="12"/><text x="48" y="157" class="head">发送提交</text><text x="48" y="196" class="code">D7 / K7</text>
+  <path class="arrow" d="M208 175h31"/>
+  <rect x="245" y="121" width="161" height="105" rx="12" fill="#f3ddbc"/><text x="262" y="157" class="head">回执丢失</text><text x="262" y="195" class="body">本地结果未知</text>
+  <path class="arrow" d="M408 175h31"/>
+  <rect x="445" y="121" width="318" height="105" rx="12" fill="#174c50"/><text x="464" y="157" class="head" style="fill:#fffdf7">按 K7 查询业务系统</text><text x="464" y="195" class="body" style="fill:#d7ebde">从检查点恢复同一个动作</text>
+  <path class="arrow" d="M594 228v16H205v23"/><path class="arrow" d="M594 246v21"/>
+  <rect class="paper" x="32" y="273" width="348" height="55" rx="10"/><text x="50" y="308" class="body">已受理 → 保存回执，结束任务</text>
+  <rect class="paper" x="408" y="273" width="355" height="55" rx="10"/><text x="425" y="308" class="body">仍未知 → 等待核对，保留动作键</text>
+</svg>

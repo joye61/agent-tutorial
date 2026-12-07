@@ -1,0 +1,26 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 720 330" width="720" height="330" role="img" aria-labelledby="title desc" xml:lang="zh-CN">
+  <title id="title">同一次远程查询，有两组配对关系</title>
+  <desc id="desc">模型与宿主之间用 call_id 配对工具结果。宿主与 MCP 服务之间用 JSON-RPC id 配对应答。示例编号仅用于说明。</desc>
+  <defs>
+    <marker id="arr" viewBox="0 0 8 8" markerWidth="6" markerHeight="6" refX="7" refY="4" orient="auto"><path d="M0 0 8 4 0 8z" fill="#17695d"/></marker>
+    <style>text{font-family:"Microsoft YaHei","PingFang SC","Noto Sans CJK SC",sans-serif;fill:#173e43}.mono{font-family:Consolas,"Liberation Mono",monospace}</style>
+  </defs>
+  <rect x="0" y="0" width="720" height="330" rx="16" fill="#fbfaf3" stroke="none"/>
+  <rect x="26" y="27" width="5" height="25" rx="2" fill="#17695d" stroke="none"/>
+  <text x="44" y="49" font-size="26" font-weight="700">同一次远程查询，有两组配对关系</text>
+  <text x="90" y="92" font-size="19" text-anchor="middle" font-weight="700">模型</text>
+  <path d="M90 107V289" fill="none" stroke="#a9bdb3" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" stroke-dasharray="5 5"/>
+  <text x="356" y="92" font-size="19" text-anchor="middle" font-weight="700">宿主 / MCP 客户端</text>
+  <path d="M356 107V289" fill="none" stroke="#a9bdb3" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" stroke-dasharray="5 5"/>
+  <text x="630" y="92" font-size="19" text-anchor="middle" font-weight="700">MCP 服务</text>
+  <path d="M630 107V289" fill="none" stroke="#a9bdb3" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" stroke-dasharray="5 5"/>
+  <path d="M94 141H346" fill="none" stroke="#17695d" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round" marker-end="url(#arr)"/>
+  <text x="220" y="131" font-size="16" text-anchor="middle">请求工具 · call_id = a</text>
+  <path d="M361 185H620" fill="none" stroke="#17695d" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round" marker-end="url(#arr)"/>
+  <text x="493" y="175" font-size="16" text-anchor="middle">tools/call · id = 7</text>
+  <path d="M627 226H365" fill="none" stroke="#17695d" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round" marker-end="url(#arr)"/>
+  <text x="496" y="216" font-size="16" text-anchor="middle">返回文档 · id = 7</text>
+  <path d="M351 275H99" fill="none" stroke="#17695d" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round" marker-end="url(#arr)"/>
+  <text x="220" y="264" font-size="16" text-anchor="middle">回传结果 · call_id = a</text>
+  <text x="34" y="311" font-size="16" >编号为教学示例，宿主负责关联这两段调用。</text>
+</svg>
